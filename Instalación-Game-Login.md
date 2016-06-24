@@ -1,6 +1,6 @@
 1. Editar en el HTMessage.xml los ID o líneas 301-307:
 
-		ID
+		>ID
 		301 - http://xxx.xxx.xxx.xxx/etc/gamelogin/LoginResult.php
 		302 - http://xxx.xxx.xxx.xxx/etc/gamelogin/login.php?user_id=%s&user_pass=%s
 		303 - http://xxx.xxx.xxx.xxx/etc/gamelogin/login.php?user_id=%s&user_pass=%s
