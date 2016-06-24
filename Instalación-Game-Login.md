@@ -1,45 +1,44 @@
 1. Editar en el HTMessage.xml los ID o líneas 301-307:
 
-			ID
-			301 - http://xxx.xxx.xxx.xxx/etc/gamelogin/LoginResult.php
-			302 - http://xxx.xxx.xxx.xxx/etc/gamelogin/login.php?user_id=%s&user_pass=%s
-			303 - http://xxx.xxx.xxx.xxx/etc/gamelogin/login.php?user_id=%s&user_pass=%s
-			304 - http://xxx.xxx.xxx.xxx/
-			305 - http://xxx.xxx.xxx.xxx/
-			306 - //Navy//GmLog//Data//
-			307 - http://xxx.xxx.xxx.xxx/
+		ID
+		301 - http://xxx.xxx.xxx.xxx/etc/gamelogin/LoginResult.php
+		302 - http://xxx.xxx.xxx.xxx/etc/gamelogin/login.php?user_id=%s&user_pass=%s
+		303 - http://xxx.xxx.xxx.xxx/etc/gamelogin/login.php?user_id=%s&user_pass=%s
+		304 - http://xxx.xxx.xxx.xxx/
+		305 - http://xxx.xxx.xxx.xxx/
+		306 - //Navy//GmLog//Data//
+		307 - http://xxx.xxx.xxx.xxx/
 
-		Debes reemplazar "xxx.xxx.xxx.xxx" por tu ip, ya con tu ip quedaría asi (ejemplo):
+	Debes reemplazar "xxx.xxx.xxx.xxx" por tu ip, ya con tu ip quedaría asi (ejemplo):
 
-			301 - http://5.42.113.96/etc/gamelogin/LoginResult.php
-			302 - http://5.42.113.96/etc/gamelogin/login.php?user_id=%s&user_pass=%s
-			303 - http://5.42.113.96/etc/gamelogin/login.php?user_id=%s&user_pass=%s
-			304 - http://5.42.113.96/
-			305 - http://5.42.113.96/
-			306 - //Navy//GmLog//Data//
-			307 - http://5.42.113.96/
+		301 - http://5.42.113.96/etc/gamelogin/LoginResult.php
+		302 - http://5.42.113.96/etc/gamelogin/login.php?user_id=%s&user_pass=%s
+		303 - http://5.42.113.96/etc/gamelogin/login.php?user_id=%s&user_pass=%s
+		304 - http://5.42.113.96/
+		305 - http://5.42.113.96/
+		306 - //Navy//GmLog//Data//
+		307 - http://5.42.113.96/
+
+	Guardas los cambios en el HTMessage.xml y listo!.
 
 
-		Guardas los cambios en el HTMessage.xml y listo!.
-
-
-	2. Abre el HTLauncher.exe con un editor hexadecimal, yo uso y recomiendo pspad, y busca http:// (ctrl + F):
+2. Abre el HTLauncher.exe con un editor hexadecimal, yo uso y recomiendo pspad, y busca http:// (ctrl + F):
                
-			  ID
-			14ED50 - http://xxx.xxx.xxx.xxx/s_gamelogin/login.php?user_id=%s&user_pass=%s
-			14EDAQ - http://xxx.xxx.xxx.xxx/s_gamelogin/login.php?user_id=%s&user_pass=%s
+		  ID
+		14ED50 - http://xxx.xxx.xxx.xxx/s_gamelogin/login.php?user_id=%s&user_pass=%s
+		14EDAQ - http://xxx.xxx.xxx.xxx/s_gamelogin/login.php?user_id=%s&user_pass=%s
 
-			Debes reemplazar "xxx.xxx.xxx.xxx" por tu ip, al igual que en el HTMessage.xml, quedaría así:
+		Debes reemplazar "xxx.xxx.xxx.xxx" por tu ip, al igual que en el HTMessage.xml, quedaría así:
 
-			14ED50 - http://5.42.113.96/s_gamelogin/login.php?user_id=%s&user_pass=%s
-			14EDAQ - http://5.42.113.96/s_gamelogin/login.php?user_id=%s&user_pass=%s
+		14ED50 - http://5.42.113.96/s_gamelogin/login.php?user_id=%s&user_pass=%s
+		14EDAQ - http://5.42.113.96/s_gamelogin/login.php?user_id=%s&user_pass=%s
 
-		OJO: Son solo estas 2 líneas.
+	OJO: Son solo estas 2 líneas.
 
-		Guardas el launcher y listo.
+	Guardas el launcher y listo.
 
 
-   3. Por último queda el serverlist.txt del cliente, en la parte de arriba le pones (en una nueva línea) 0 2 por ejemplo:
+3. Por último queda el serverlist.txt del cliente, en la parte de arriba le pones (en una nueva línea) 0 2 por ejemplo:
 
 			0  2
 			0  0 5.42.113.96 1000 
